@@ -4,6 +4,8 @@ Real-time hazard detection for electric scooters. A webcam feed is analyzed usin
 
 Devpost link with demo: https://devpost.com/software/hazard-detection-system
 
+Presentation Slides: https://docs.google.com/presentation/d/1xboYE97e8TrU6aKs17bsByhl80DcrsnCnYDlDtEGUJ0/edit?usp=sharing
+
 ---
 
 ## What it does
